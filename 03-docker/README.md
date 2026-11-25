@@ -22,30 +22,30 @@ Dockerfile + compose  ──▶   ECR + ECS Fargate + ALB ──▶ GitHub Actio
 ## Parte A: Ambiente (sessão 1)
 
 ### A1. WSL2 + Ubuntu
-- [ ] Instalar o WSL2 com Ubuntu (`wsl --install` no PowerShell **como administrador**)
-- [ ] Reiniciar o PC e criar o usuário Linux (nome e senha **só seus**, não precisa ser igual ao do Windows)
-- [ ] Atualizar os pacotes: `sudo apt update && sudo apt upgrade -y`
-- [ ] Instalar a extensão **WSL** no VS Code e abrir uma pasta do Ubuntu com `code .`
+- [x] Instalar o WSL2 com Ubuntu (`wsl --install` no PowerShell **como administrador**)
+- [x] Reiniciar o PC e criar o usuário Linux (nome e senha **só seus**, não precisa ser igual ao do Windows)
+- [x] Atualizar os pacotes: `sudo apt update && sudo apt upgrade -y`
+- [x] Instalar a extensão **WSL** no VS Code e abrir uma pasta do Ubuntu com `code .`
 
 ### A2. Docker
 - [x] Docker Desktop já instalado (v29.8.2), que usa o WSL2 por baixo
-- [ ] Ligar a **integração com o Ubuntu**: Docker Desktop → Settings → Resources → WSL integration
-- [ ] `docker run hello-world` **de dentro do Ubuntu** 🎉
-- [ ] Rodar o `docker` sem `sudo` (grupo `docker`) e entender **por que** isso é poderoso (e perigoso)
+- [x] Ligar a **integração com o Ubuntu**: Docker Desktop → Settings → Resources → WSL integration
+- [x] `docker run hello-world` **de dentro do Ubuntu** 🎉
+- [x] Rodar o `docker` sem `sudo` (grupo `docker`) e entender **por que** isso é poderoso (e perigoso)
 
 ### A3. O repositório dentro do Linux
-- [ ] Configurar o Git no Ubuntu (`user.name`, `user.email`)
-- [ ] Autenticar no GitHub a partir do Ubuntu
-- [ ] Clonar o repositório em `~/projetos/` (**não** em `/mnt/c/...`, porque fica lento)
+- [x] Configurar o Git no Ubuntu (`user.name`, `user.email`)
+- [x] Autenticar no GitHub a partir do Ubuntu
+- [x] Clonar o repositório em `~/projetos/` (**não** em `/mnt/c/...`, porque fica lento)
 
 ---
 
 ## Parte B: Containers na mão (sessão 1-2)
 
-- [ ] Subir um `nginx` e acessar no navegador: `-d`, `-p 8080:80`, `--name`
-- [ ] Os comandos do dia a dia: `ps`, `ps -a`, `logs`, `exec -it`, `stop`, `start`, `rm`
-- [ ] Servir o site do Projeto 02 com **bind mount** (`-v`), editar o HTML e ver mudar na hora
-- [ ] Criar um arquivo **dentro** do container, apagar o container e ver o arquivo sumir.
+- [x] Subir um `nginx` e acessar no navegador: `-d`, `-p 8080:80`, `--name`
+- [x] Os comandos do dia a dia: `ps`, `ps -a`, `logs`, `exec -it`, `stop`, `start`, `rm`
+- [x] Servir o site do Projeto 02 com **bind mount** (`-v`), editar o HTML e ver mudar na hora
+- [x] Criar um arquivo **dentro** do container, apagar o container e ver o arquivo sumir.
       Anotar no diário: **por que o container é descartável?**
 
 ---
@@ -53,11 +53,11 @@ Dockerfile + compose  ──▶   ECR + ECS Fargate + ALB ──▶ GitHub Actio
 ## Parte C: Sua primeira imagem (sessão 2)
 
 Pasta: `03-docker/site/`
-- [ ] Escrever um `Dockerfile` que empacota o site (base `nginx:alpine`)
-- [ ] `docker build -t meu-site:1.0 .` e rodar a imagem
-- [ ] Ver as **camadas** com `docker history meu-site:1.0`
-- [ ] Experimento de **cache**: mudar só o HTML, rebuildar e ver quais passos dizem `CACHED`
-- [ ] Criar um `.dockerignore` e explicar pra que serve
+- [x] Escrever um `Dockerfile` que empacota o site (base `nginx:alpine`)
+- [x] `docker build -t meu-site:1.0 .` e rodar a imagem
+- [x] Ver as **camadas** com `docker history meu-site:1.0`
+- [x] Experimento de **cache**: mudar só o HTML, rebuildar e ver quais passos dizem `CACHED`
+- [x] Criar um `.dockerignore` e explicar pra que serve
 
 ---
 
